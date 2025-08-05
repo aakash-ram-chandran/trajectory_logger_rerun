@@ -1,0 +1,10 @@
+# requirements.txt
+numpy
+pandas
+matplotlib
+scipy
+trimesh
+
+# rerun-sdk 0.24 version
+rerun-sdk==0.24.0
+
